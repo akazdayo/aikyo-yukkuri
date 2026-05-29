@@ -13,7 +13,7 @@
     "@aikyo/firehose": "catalog:",
     "@aikyo/server": "catalog:",
     "@aikyo/utils": "catalog:",
-    "ws": "^8.18.3"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "@types/ws": "^8.18.1",
